@@ -7,7 +7,7 @@ librosa==0.11.0
 transnetv2_pytorch==1.0.5
 langchain==1.2.4
 langchain_mcp_adapters==0.2.1
-langchain_openai==1.1.6
+langchain_openai==1.1.14
 ffmpeg-python==0.2.0
 aiofiles==23.2.1
 skillkit==0.4.0
